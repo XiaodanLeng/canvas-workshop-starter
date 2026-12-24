@@ -1,0 +1,15 @@
+# Never save credentials to GitHub
+.env
+.env.*
+
+# Course exports stay in the Codespace; download the ones you need
+canvas_exports/
+
+# Python's temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Files your computer adds
+.DS_Store
+Thumbs.db
